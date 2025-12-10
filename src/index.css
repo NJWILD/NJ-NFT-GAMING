@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-orbitron: "Orbitron", sans-serif;
+  --font-audiowide: "Audiowide", sans-serif;
+  --font-exo2: "Exo 2", sans-serif;
+  --font-bebasneue: "Bebas Neue", sans-serif;
+  --font-montserrat: "Montserrat", sans-serif;
+  --font-pressStart: "Press Start 2P", system-ui;
+  --font-boogaloo: "Boogaloo", sans-serif;
+  --font-lucky: "Luckiest Guy", cursive;
+}
+
+* {
+  scroll-behavior: smooth;
+}
